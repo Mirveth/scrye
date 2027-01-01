@@ -60,10 +60,10 @@
     "vitest": "^5.1.2"
   },
   "description": "A local-first desktop budget app that forecasts your cash flow day by day.",
-  "homepage": "https://github.com/Quifea/scrye",
+  "homepage": "https://github.com/Mirveth/scrye",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Quifea/scrye.git"
+    "url": "git+https://github.com/Mirveth/scrye.git"
   },
   "license": "MIT"
 }

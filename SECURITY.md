@@ -6,7 +6,7 @@ data safety matters more than anything else in this project.
 ## Reporting a problem
 
 Please **do not open a public issue** for a security problem. Use GitHub's private
-[security advisory form](https://github.com/Quifea/scrye/security/advisories/new) instead.
+[security advisory form](https://github.com/Mirveth/scrye/security/advisories/new) instead.
 Include the version, your operating system, steps to reproduce and what you expected to happen.
 You should get a first reply within a week.
 

@@ -31,5 +31,5 @@ First public release.
 - Installers for Windows, macOS (universal, ad-hoc signed) and Linux, with SHA-256 checksums
   and build provenance attestations.
 
-[Unreleased]: https://github.com/Quifea/scrye/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/Quifea/scrye/releases/tag/v0.1.0
+[Unreleased]: https://github.com/Mirveth/scrye/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/Mirveth/scrye/releases/tag/v0.1.0
