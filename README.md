@@ -7,12 +7,12 @@
 **See your cash flow before it happens.**<br />
 A local-first desktop budget app. Your money lives in plain files on your own computer.
 
-[Download](https://github.com/Quifea/scrye/releases/latest) ·
-[Web demo](https://quifea.github.io/scrye/) ·
+[Download](https://github.com/Mirveth/scrye/releases/latest) ·
+[Web demo](https://mirveth.github.io/scrye/) ·
 [Türkçe](README.tr.md)
 
-[![Release](https://img.shields.io/github/v/release/Quifea/scrye?include_prereleases&label=release)](https://github.com/Quifea/scrye/releases)
-[![CI](https://github.com/Quifea/scrye/actions/workflows/ci.yml/badge.svg)](https://github.com/Quifea/scrye/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/Mirveth/scrye?include_prereleases&label=release)](https://github.com/Mirveth/scrye/releases)
+[![CI](https://github.com/Mirveth/scrye/actions/workflows/ci.yml/badge.svg)](https://github.com/Mirveth/scrye/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 <img src="docs/img/en/ledger.png" alt="Scrye ledger: current balance, month income and expenses, upcoming payments, quick entry and month summary" />
@@ -94,7 +94,7 @@ same as your other documents. Use the encrypted `.scrye` backup to move your dat
 
 ## Install
 
-Download the latest version from [Releases](https://github.com/Quifea/scrye/releases/latest).
+Download the latest version from [Releases](https://github.com/Mirveth/scrye/releases/latest).
 
 | System  | File                                         | Notes                                                                   |
 | ------- | -------------------------------------------- | ----------------------------------------------------------------------- |

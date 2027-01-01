@@ -2,9 +2,9 @@
 name = "scrye"
 version = "0.1.0"
 description = "A local-first desktop budget app that forecasts your cash flow day by day"
-authors = ["Quifea"]
+authors = ["Mirveth"]
 license = "MIT"
-repository = "https://github.com/Quifea/scrye"
+repository = "https://github.com/Mirveth/scrye"
 edition = "2024"
 
 [lib]

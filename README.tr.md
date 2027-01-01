@@ -8,12 +8,12 @@
 Yerel öncelikli bir masaüstü bütçe uygulaması. Paranın kaydı kendi bilgisayarında, okunur
 dosyalarda durur.
 
-[İndir](https://github.com/Quifea/scrye/releases/latest) ·
-[Web demosu](https://quifea.github.io/scrye/) ·
+[İndir](https://github.com/Mirveth/scrye/releases/latest) ·
+[Web demosu](https://mirveth.github.io/scrye/) ·
 [English](README.md)
 
-[![Sürüm](https://img.shields.io/github/v/release/Quifea/scrye?include_prereleases&label=s%C3%BCr%C3%BCm)](https://github.com/Quifea/scrye/releases)
-[![CI](https://github.com/Quifea/scrye/actions/workflows/ci.yml/badge.svg)](https://github.com/Quifea/scrye/actions/workflows/ci.yml)
+[![Sürüm](https://img.shields.io/github/v/release/Mirveth/scrye?include_prereleases&label=s%C3%BCr%C3%BCm)](https://github.com/Mirveth/scrye/releases)
+[![CI](https://github.com/Mirveth/scrye/actions/workflows/ci.yml/badge.svg)](https://github.com/Mirveth/scrye/actions/workflows/ci.yml)
 [![Lisans: MIT](https://img.shields.io/badge/lisans-MIT-blue.svg)](LICENSE)
 
 <img src="docs/img/tr/ledger.png" alt="Scrye defteri: şu anki bakiye, ayın geliri ve gideri, yaklaşan ödemeler, hızlı giriş ve ay özeti" />
@@ -93,7 +93,7 @@ bunları da okuyabilir. Veriyi başka bir yere taşırken şifreli `.scrye` yede
 
 ## Kurulum
 
-Son sürümü [Releases](https://github.com/Quifea/scrye/releases/latest) sayfasından indir.
+Son sürümü [Releases](https://github.com/Mirveth/scrye/releases/latest) sayfasından indir.
 
 | Sistem  | Dosya                                         | Not                                                                     |
 | ------- | --------------------------------------------- | ----------------------------------------------------------------------- |
